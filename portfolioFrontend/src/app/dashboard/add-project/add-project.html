@@ -1,0 +1,53 @@
+<h2>Add Project</h2>
+
+<form [formGroup]="projectForm" (ngSubmit)="addProject()">
+
+    <input
+        type="text"
+        placeholder="Title"
+        formControlName="title">
+
+    <br><br>
+
+    <textarea
+        placeholder="Description"
+        formControlName="description">
+    </textarea>
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Image URL"
+        formControlName="image">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="GitHub Link"
+        formControlName="githubLink">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Live Link"
+        formControlName="liveLink">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Technologies (comma separated)"
+        formControlName="technologies">
+
+    <br><br>
+
+    <button type="submit">
+
+        Add Project
+
+    </button>
+
+</form>

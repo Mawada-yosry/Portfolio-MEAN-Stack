@@ -1,0 +1,38 @@
+<section class="section">
+
+  <h2 class="section-title">
+
+    Contact Me
+
+  </h2>
+
+  <form class="contact-form" [formGroup]="messageForm" (ngSubmit)="sendMessage()">
+
+    <input
+      type="text"
+      placeholder="Your Name"
+      formControlName="name">
+
+    <input
+      type="email"
+      placeholder="Your Email"
+      formControlName="email">
+
+    <input
+      type="text"
+      placeholder="Subject"
+      formControlName="subject">
+
+    <textarea
+      placeholder="Your Message"
+      formControlName="message"></textarea>
+
+    <button class="btn" type="submit">
+
+      Send Message
+
+    </button>
+
+  </form>
+
+</section>

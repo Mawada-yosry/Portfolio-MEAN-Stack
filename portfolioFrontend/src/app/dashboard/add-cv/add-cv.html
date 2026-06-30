@@ -1,0 +1,25 @@
+<h2>Add CV</h2>
+
+<form [formGroup]="cvForm" (ngSubmit)="addCV()">
+
+    <input
+        type="text"
+        placeholder="File Name"
+        formControlName="fileName">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="File URL"
+        formControlName="fileURL">
+
+    <br><br>
+
+    <button type="submit">
+
+        Add CV
+
+    </button>
+
+</form>

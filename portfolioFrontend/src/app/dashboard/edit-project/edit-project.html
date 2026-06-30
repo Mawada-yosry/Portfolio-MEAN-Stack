@@ -1,0 +1,96 @@
+<h2>Edit Project</h2>
+
+<form [formGroup]="projectForm" (ngSubmit)="updateProject()">
+
+    <div>
+
+        <label>Title</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="title">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Description</label>
+
+        <br>
+
+        <textarea
+            rows="5"
+            formControlName="description">
+        </textarea>
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Image URL</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="image">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>GitHub Link</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="githubLink">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Live Link</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="liveLink">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Technologies (comma separated)</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="technologies">
+
+    </div>
+
+    <br>
+
+    <button type="submit">
+
+        Update Project
+
+    </button>
+
+</form>

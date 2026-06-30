@@ -1,0 +1,39 @@
+<section class="section">
+
+  <h2 class="section-title">
+
+    My CV
+
+  </h2>
+
+  @for(item of cvs; track item._id){
+
+  <div class="about-container">
+
+    <div class="about-content">
+
+      <h3>
+
+        {{item.fileName}}
+
+      </h3>
+
+      <p>
+
+        Download my latest CV.
+
+      </p>
+
+      <a [href]="item.fileURL" target="_blank" class="btn-outline">
+
+        Download CV
+
+      </a>
+
+    </div>
+
+  </div>
+
+  }
+
+</section>

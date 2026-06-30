@@ -1,0 +1,39 @@
+<h2>Add About</h2>
+
+<form [formGroup]="aboutForm" (ngSubmit)="addAbout()">
+
+    <input
+        type="text"
+        placeholder="Name"
+        formControlName="name">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Title"
+        formControlName="title">
+
+    <br><br>
+
+    <textarea
+        placeholder="Description"
+        formControlName="description">
+    </textarea>
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Image URL"
+        formControlName="image">
+
+    <br><br>
+
+    <button type="submit">
+
+        Add About
+
+    </button>
+
+</form>

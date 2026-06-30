@@ -1,0 +1,39 @@
+<h2>Edit CV</h2>
+
+<form [formGroup]="cvForm" (ngSubmit)="updateCV()">
+
+    <div>
+
+        <label>File Name</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="fileName">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>File URL</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="fileURL">
+
+    </div>
+
+    <br>
+
+    <button type="submit">
+
+        Update CV
+
+    </button>
+
+</form>

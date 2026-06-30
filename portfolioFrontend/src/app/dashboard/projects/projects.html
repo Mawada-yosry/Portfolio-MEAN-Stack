@@ -1,0 +1,66 @@
+<h2>Dashboard Projects</h2>
+
+<a routerLink="/dashboard/add-project" class="btn">Add Project</a>
+
+<br><br>
+
+<table border="1">
+
+    <thead>
+
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Image</th>
+            <th>GitHub</th>
+            <th>Live</th>
+            <th>Technologies</th>
+            <th>Actions</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @for (item of projects; track item._id) {
+
+        <tr>
+
+            <td>{{ item.title }}</td>
+            <td>{{ item.description }}</td>
+
+            <td>
+                <img [src]="item.image" width="80">
+            </td>
+
+            <td>
+                <a [href]="item.githubLink" target="_blank">GitHub</a>
+            </td>
+
+            <td>
+                <a [href]="item.liveLink" target="_blank">Live</a>
+            </td>
+
+            <td>
+                @for (tech of item.technologies; track tech) {
+                    <span>{{ tech }} </span>
+                }
+            </td>
+
+            <td>
+                <button (click)="editProject(item._id!)">
+                    Edit
+                </button>
+
+                <button (click)="deleteProject(item._id!)">
+                    Delete
+                </button>
+            </td>
+
+        </tr>
+
+        }
+
+    </tbody>
+
+</table>

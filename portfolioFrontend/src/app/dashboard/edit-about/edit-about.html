@@ -1,0 +1,68 @@
+<h2>Edit About</h2>
+
+<form [formGroup]="aboutForm" (ngSubmit)="updateAbout()">
+
+    <div>
+
+        <label>Name</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="name">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Title</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="title">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Description</label>
+
+        <br>
+
+        <textarea
+            rows="5"
+            formControlName="description">
+        </textarea>
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Image URL</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="image">
+
+    </div>
+
+    <br>
+
+    <button type="submit">
+
+        Update About
+
+    </button>
+
+</form>

@@ -1,0 +1,25 @@
+<h2>Add Skill</h2>
+
+<form [formGroup]="skillForm" (ngSubmit)="addSkill()">
+
+    <input
+        type="text"
+        placeholder="Skill Name"
+        formControlName="name">
+
+    <br><br>
+
+    <input
+        type="number"
+        placeholder="Percentage"
+        formControlName="percentage">
+
+    <br><br>
+
+    <button type="submit">
+
+        Add Skill
+
+    </button>
+
+</form>

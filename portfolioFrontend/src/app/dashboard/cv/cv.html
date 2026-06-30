@@ -1,0 +1,47 @@
+<h2>Dashboard CV</h2>
+
+<a routerLink="/dashboard/add-cv" class="btn">Add CV</a>
+
+<br><br>
+
+<table border="1">
+
+    <thead>
+
+        <tr>
+            <th>File Name</th>
+            <th>File URL</th>
+            <th>Actions</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @for (item of cvs; track item._id) {
+
+        <tr>
+
+            <td>{{ item.fileName }}</td>
+
+            <td>
+                <a [href]="item.fileURL" target="_blank">{{ item.fileURL }}</a>
+            </td>
+
+            <td>
+                <button (click)="editCV(item._id!)">
+                    Edit
+                </button>
+
+                <button (click)="deleteCV(item._id!)">
+                    Delete
+                </button>
+            </td>
+
+        </tr>
+
+        }
+
+    </tbody>
+
+</table>

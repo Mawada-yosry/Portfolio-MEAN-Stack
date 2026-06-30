@@ -1,0 +1,44 @@
+<h2>Dashboard Skills</h2>
+
+<a routerLink="/dashboard/add-skill" class="btn">Add Skill</a>
+
+<br><br>
+
+<table border="1">
+
+    <thead>
+
+        <tr>
+            <th>Name</th>
+            <th>Percentage</th>
+            <th>Actions</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @for (item of skills; track item._id) {
+
+        <tr>
+
+            <td>{{ item.name }}</td>
+            <td>{{ item.percentage }}%</td>
+
+            <td>
+                <button (click)="editSkill(item._id!)">
+                    Edit
+                </button>
+
+                <button (click)="deleteSkill(item._id!)">
+                    Delete
+                </button>
+            </td>
+
+        </tr>
+
+        }
+
+    </tbody>
+
+</table>

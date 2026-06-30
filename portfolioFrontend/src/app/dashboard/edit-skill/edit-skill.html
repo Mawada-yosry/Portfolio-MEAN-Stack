@@ -1,0 +1,39 @@
+<h2>Edit Skill</h2>
+
+<form [formGroup]="skillForm" (ngSubmit)="updateSkill()">
+
+    <div>
+
+        <label>Name</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="name">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Percentage</label>
+
+        <br>
+
+        <input
+            type="number"
+            formControlName="percentage">
+
+    </div>
+
+    <br>
+
+    <button type="submit">
+
+        Update Skill
+
+    </button>
+
+</form>

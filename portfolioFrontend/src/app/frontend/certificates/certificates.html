@@ -1,0 +1,41 @@
+<section class="section">
+
+  <h2 class="section-title">
+
+    Certificates
+
+  </h2>
+
+  <div class="certificate-grid">
+
+    @for(item of certificates; track item._id){
+
+    <div class="certificate-card">
+
+      <img [src]="item.image" [alt]="item.title" width="120">
+
+      <h3>
+
+        {{item.title}}
+
+      </h3>
+
+      <p>
+
+        {{item.organization}}
+
+      </p>
+
+      <p>
+
+        {{item.issueDate}}
+
+      </p>
+
+    </div>
+
+    }
+
+  </div>
+
+</section>

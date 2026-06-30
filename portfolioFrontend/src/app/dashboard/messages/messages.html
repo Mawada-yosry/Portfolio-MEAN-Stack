@@ -1,0 +1,44 @@
+<h2>Dashboard Messages</h2>
+
+<h3>Total: {{ messages.length }}</h3>
+
+<br>
+
+<table border="1">
+
+    <thead>
+
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Subject</th>
+            <th>Message</th>
+            <th>Actions</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @for (item of messages; track item._id) {
+
+        <tr>
+
+            <td>{{ item.name }}</td>
+            <td>{{ item.email }}</td>
+            <td>{{ item.subject }}</td>
+            <td>{{ item.message }}</td>
+
+            <td>
+                <button (click)="deleteMessage(item._id!)">
+                    Delete
+                </button>
+            </td>
+
+        </tr>
+
+        }
+
+    </tbody>
+
+</table>

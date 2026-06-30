@@ -1,0 +1,23 @@
+<section class="section">
+
+  <h2 class="section-title">
+    Skills
+  </h2>
+
+  <div class="skills-grid">
+
+    @for(item of skills; track item._id){
+
+      <div class="skill-card">
+
+        <h3>{{item.name}}</h3>
+
+        <p>{{item.percentage}}%</p>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>

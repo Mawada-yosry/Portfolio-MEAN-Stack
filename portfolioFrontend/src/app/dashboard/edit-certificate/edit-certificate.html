@@ -1,0 +1,67 @@
+<h2>Edit Certificate</h2>
+
+<form [formGroup]="certificateForm" (ngSubmit)="updateCertificate()">
+
+    <div>
+
+        <label>Title</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="title">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Organization</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="organization">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Issue Date</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="issueDate">
+
+    </div>
+
+    <br>
+
+    <div>
+
+        <label>Image URL</label>
+
+        <br>
+
+        <input
+            type="text"
+            formControlName="image">
+
+    </div>
+
+    <br>
+
+    <button type="submit">
+
+        Update Certificate
+
+    </button>
+
+</form>

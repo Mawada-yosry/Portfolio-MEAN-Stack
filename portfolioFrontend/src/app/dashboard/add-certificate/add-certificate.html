@@ -1,0 +1,39 @@
+<h2>Add Certificate</h2>
+
+<form [formGroup]="certificateForm" (ngSubmit)="addCertificate()">
+
+    <input
+        type="text"
+        placeholder="Title"
+        formControlName="title">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Organization"
+        formControlName="organization">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Issue Date"
+        formControlName="issueDate">
+
+    <br><br>
+
+    <input
+        type="text"
+        placeholder="Image URL"
+        formControlName="image">
+
+    <br><br>
+
+    <button type="submit">
+
+        Add Certificate
+
+    </button>
+
+</form>
